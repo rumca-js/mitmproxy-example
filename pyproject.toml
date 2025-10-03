@@ -1,0 +1,21 @@
+# if poetry update takes forever
+# export PYTHON_KEYRING_BACKEND=keyring.backends.fail.Keyring
+
+[tool.poetry]
+name = "mitmproxy-example"
+version = "0.0.1"
+description = "Mitmproxy example"
+authors = ["Iwan Grozny <renegat@renegat0x0.ddns.net>"]
+license = "GPL3"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+mitmproxy="*"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.10.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
